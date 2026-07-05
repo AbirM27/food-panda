@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FoodExpress | Online Food Delivery</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="logo">
+
+            <h2>FoodExpress</h2>
+
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="#home">Home</a>
+            </li>
+
+            <li>
+                <a href="#restaurants">Restaurants</a>
+            </li>
+
+            <li>
+                <a href="#foods">Foods</a>
+            </li>
+
+            <li>
+                <a href="#offers">Offers</a>
+            </li>
+
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+
+        </ul>
+
+        <div class="nav-right">
+
+            <button id="locationBtn">
+
+                📍 Location
+
+            </button>
+
+            <button id="wishlistBtn">
+
+                ❤️
+                <span id="wishlistCount">0</span>
+
+            </button>
+
+            <button id="cartBtn">
+
+                🛒
+                <span id="cartCount">0</span>
+
+            </button>
+
+            <button id="profileBtn">
+
+                👤
+
+            </button>
+
+        </div>
+
+    </nav>
+
+    <section id="home" class="hero">
+
+        <div class="hero-left">
+
+            <h1>
+
+                Your Favorite Food,
+                Delivered Fast
+
+            </h1>
+
+            <p>
+
+                Order delicious meals from
+                your favourite restaurants.
+
+            </p>
+
+            <div class="search-box">
+
+                <input type="text" id="searchFood" placeholder="Search food or restaurant">
+
+                <button id="searchBtn">
+
+                    Search
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="hero-right">
+
+            <img src="assets/images/hero.png" alt="Hero Image">
+
+        </div>
+
+    </section>
+
+    <section class="promo">
+
+        <div class="promo-card">
+
+            <h2>
+
+                🎁 Get 30% OFF
+
+            </h2>
+
+            <p>
+
+                Use Code
+
+                <strong>
+
+                    FOOD30
+
+                </strong>
+
+            </p>
+
+        </div>
+
+        <div class="promo-card">
+
+            <h2>
+
+                🚴 Free Delivery
+
+            </h2>
+
+            <p>
+
+                On orders above ৳500
+
+            </p>
+
+        </div>
+
+        <div class="promo-card">
+
+            <h2>
+
+                🔥 Trending Today
+
+            </h2>
+
+            <p>
+
+                Burger • Pizza • Biryani
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="category-section">
+
+        <div class="section-title">
+
+            <h2>
+
+                Food Categories
+
+            </h2>
+
+        </div>
+
+        <div class="category-container">
+
+            <div class="category-card">
+
+                <img src="assets/images/burger.png" alt="Burger">
+
+                <h3>
+
+                    Burger
+
+                </h3>
+
+            </div>
+
+            <div class="category-card">
+
+                <img src="assets/images/pizza.png" alt="Pizza">
+
+                <h3>
+
+                    Pizza
+
+                </h3>
+
+            </div>
+
+            <div class="category-card">
+
+                <img src="assets/images/biryani.png" alt="Biryani">
+
+                <h3>
+
+                    Biryani
+
+                </h3>
+
+            </div>
+
+            <div class="category-card">
+
+                <img src="assets/images/drinks.png" alt="Drinks">
+
+                <h3>
+
+                    Drinks
+
+                </h3>
+
+            </div>
+
+            <div class="category-card">
+
+                <img src="assets/images/dessert.png" alt="Dessert">
+
+                <h3>
+
+                    Dessert
+
+                </h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="restaurants" class="restaurant-section">
+
+        <div class="section-title">
+
+            <h2>
+
+                Featured Restaurants
+
+            </h2>
+
+        </div>
+
+        <div class="restaurant-container">
+            <div class="restaurant-card">
+
+                <img src="assets/images/restaurant1.jpg" alt="Burger House">
+
+                <div class="restaurant-info">
+
+                    <h3>Burger House</h3>
+
+                    <div class="restaurant-meta">
+
+                        <span>⭐ 4.8</span>
+                        <span>🟢 Open</span>
+
+                    </div>
+
+                    <div class="restaurant-meta">
+
+                        <span>🚴 ৳49 Delivery</span>
+                        <span>⏱ 25-35 min</span>
+
+                    </div>
+
+                    <p>Burger • Fast Food • Drinks</p>
+
+                    <button class="view-menu-btn">
+
+                        View Menu
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="restaurant-card">
+
+                <img src="assets/images/restaurant2.jpg" alt="Pizza Point">
+
+                <div class="restaurant-info">
+
+                    <h3>Pizza Point</h3>
+
+                    <div class="restaurant-meta">
+
+                        <span>⭐ 4.9</span>
+                        <span>🟢 Open</span>
+
+                    </div>
+
+                    <div class="restaurant-meta">
+
+                        <span>🚴 ৳39 Delivery</span>
+                        <span>⏱ 20-30 min</span>
+
+                    </div>
+
+                    <p>Pizza • Pasta • Dessert</p>
+
+                    <button class="view-menu-btn">
+
+                        View Menu
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="restaurant-card">
+
+                <img src="assets/images/restaurant3.jpg" alt="Biryani King">
+
+                <div class="restaurant-info">
+
+                    <h3>Biryani King</h3>
+
+                    <div class="restaurant-meta">
+
+                        <span>⭐ 4.7</span>
+                        <span>🔴 Closed</span>
+
+                    </div>
+
+                    <div class="restaurant-meta">
+
+                        <span>🚴 ৳59 Delivery</span>
+                        <span>⏱ 35-45 min</span>
+
+                    </div>
+
+                    <p>Biryani • Kebab • Drinks</p>
+
+                    <button class="view-menu-btn">
+
+                        View Menu
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="foods" class="food-section">
+
+        <div class="section-header">
+
+            <h2>
+
+                Popular Foods
+
+            </h2>
+
+            <select id="categoryFilter">
+
+                <option value="all">
+
+                    All Categories
+
+                </option>
+
+                <option value="burger">
+
+                    Burger
+
+                </option>
+
+                <option value="pizza">
+
+                    Pizza
+
+                </option>
+
+                <option value="biryani">
+
+                    Biryani
+
+                </option>
+
+                <option value="drinks">
+
+                    Drinks
+
+                </option>
+
+            </select>
+
+        </div>
+
+        <div id="foodContainer" class="food-container">
+
+            <div class="food-card">
+
+                <span class="badge">
+
+                    🔥 Best Seller
+
+                </span>
+
+                <button class="wishlist-btn">
+
+                    ❤️
+
+                </button>
+
+                <img src="assets/images/burger.png" alt="Burger">
+
+                <h3>
+
+                    Cheese Burger
+
+                </h3>
+
+                <p>
+
+                    Juicy grilled beef burger with cheese.
+
+                </p>
+
+                <div class="food-details">
+
+                    <span>
+
+                        ⭐ 4.8
+
+                    </span>
+
+                    <span>
+
+                        ⏱ 20 min
+
+                    </span>
+
+                </div>
+
+                <h4>
+
+                    ৳250
+
+                </h4>
+
+                <button class="add-cart-btn">
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+            <div class="food-card">
+
+                <span class="badge">
+
+                    ⭐ Popular
+
+                </span>
+
+                <button class="wishlist-btn">
+
+                    ❤️
+
+                </button>
+
+                <img src="assets/images/pizza.png" alt="Pizza">
+
+                <h3>
+
+                    Italian Pizza
+
+                </h3>
+
+                <p>
+
+                    Cheese loaded handmade pizza.
+
+                </p>
+
+                <div class="food-details">
+
+                    <span>
+
+                        ⭐ 4.9
+
+                    </span>
+
+                    <span>
+
+                        ⏱ 25 min
+
+                    </span>
+
+                </div>
+
+                <h4>
+
+                    ৳550
+
+                </h4>
+
+                <button class="add-cart-btn">
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+            <div class="food-card">
+
+                <span class="badge">
+
+                    🆕 New
+
+                </span>
+
+                <button class="wishlist-btn">
+
+                    ❤️
+
+                </button>
+
+                <img src="assets/images/biryani.png" alt="Biryani">
+
+                <h3>
+
+                    Kacchi Biryani
+
+                </h3>
+
+                <p>
+
+                    Authentic kacchi with tender mutton.
+
+                </p>
+
+                <div class="food-details">
+
+                    <span>
+
+                        ⭐ 4.7
+
+                    </span>
+
+                    <span>
+
+                        ⏱ 30 min
+
+                    </span>
+
+                </div>
+
+                <h4>
+
+                    ৳380
+
+                </h4>
+
+                <button class="add-cart-btn">
+
+                    Add To Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="offers" class="offer-banner">
+
+        <div class="offer-content">
+
+            <h2>
+
+                Weekend Special Offer
+
+            </h2>
+
+            <p>
+
+                Get up to 40% OFF on selected restaurants.
+
+            </p>
+
+            <button>
+
+                Explore Offers
+
+            </button>
+
+        </div>
+
+    </section>
+    <section id="cartSidebar" class="cart-sidebar">
+
+        <div class="cart-header">
+
+            <h2>My Cart</h2>
+
+            <button id="closeCart">
+
+                ✖
+
+            </button>
+
+        </div>
+
+        <div id="cartItems" class="cart-items">
+
+        </div>
+
+        <div class="cart-summary">
+
+            <div class="summary-row">
+
+                <span>Subtotal</span>
+
+                <span id="subtotal">
+
+                    ৳0
+
+                </span>
+
+            </div>
+
+            <div class="summary-row">
+
+                <span>Delivery Fee</span>
+
+                <span id="deliveryFee">
+
+                    ৳60
+
+                </span>
+
+            </div>
+
+            <div class="summary-row">
+
+                <span>Discount</span>
+
+                <span id="discount">
+
+                    ৳0
+
+                </span>
+
+            </div>
+
+            <div class="summary-row total">
+
+                <span>Total</span>
+
+                <span id="grandTotal">
+
+                    ৳60
+
+                </span>
+
+            </div>
+
+            <button id="checkoutBtn" class="primary-btn">
+
+                Checkout
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <section id="checkout" class="checkout-section">
+
+        <div class="section-title">
+
+            <h2>
+
+                Checkout
+
+            </h2>
+
+        </div>
+
+        <form id="checkoutForm">
+
+            <div class="form-row">
+
+                <input type="text" id="customerName" placeholder="Full Name" required>
+
+                <input type="text" id="customerPhone" placeholder="Phone Number" required>
+
+            </div>
+
+            <input type="text" id="deliveryLocation" placeholder="Delivery Address" required>
+
+            <textarea id="orderNote" placeholder="Order Note (Optional)"></textarea>
+
+            <select id="paymentMethod">
+
+                <option>
+
+                    Cash On Delivery
+
+                </option>
+
+                <option>
+
+                    bKash
+
+                </option>
+
+                <option>
+
+                    Nagad
+
+                </option>
+
+                <option>
+
+                    Visa Card
+
+                </option>
+
+            </select>
+
+            <button type="submit" class="primary-btn">
+
+                Place Order
+
+            </button>
+
+        </form>
+
+    </section>
+
+    <section id="tracking" class="tracking-section">
+
+        <div class="section-title">
+
+            <h2>
+
+                Order Tracking
+
+            </h2>
+
+        </div>
+
+        <div class="tracking-container">
+
+            <div class="tracking-step active">
+
+                📦
+
+                <p>
+
+                    Order Received
+
+                </p>
+
+            </div>
+
+            <div class="tracking-step">
+
+                👨‍🍳
+
+                <p>
+
+                    Preparing
+
+                </p>
+
+            </div>
+
+            <div class="tracking-step">
+
+                🍳
+
+                <p>
+
+                    Cooking
+
+                </p>
+
+            </div>
+
+            <div class="tracking-step">
+
+                🛵
+
+                <p>
+
+                    On The Way
+
+                </p>
+
+            </div>
+
+            <div class="tracking-step">
+
+                ✅
+
+                <p>
+
+                    Delivered
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="wishlist" class="wishlist-section">
+
+        <div class="section-title">
+
+            <h2>
+
+                Wishlist
+
+            </h2>
+
+        </div>
+
+        <div id="wishlistContainer" class="wishlist-container">
+
+        </div>
+
+    </section>
+
+    <section id="profile" class="profile-section">
+
+        <div class="profile-card">
+
+            <img src="assets/images/user.png" alt="User">
+
+            <h2>
+
+                Guest User
+
+            </h2>
+
+            <p>
+
+                guest@foodexpress.com
+
+            </p>
+
+            <button id="editProfileBtn">
+
+                Edit Profile
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <section id="locationModal" class="location-modal">
+
+        <div class="location-box">
+
+            <h2>
+
+                Choose Delivery Location
+
+            </h2>
+
+            <input type="text" id="locationInput" placeholder="Enter your area">
+
+            <button id="saveLocation" class="primary-btn">
+
+                Save Location
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <section id="notifications" class="notification-area">
+
+        <div id="toastNotification" class="toast">
+
+            Welcome to FoodExpress
+
+        </div>
+
+    </section>
+
+    <section id="contact" class="contact-section">
+
+        <div class="section-title">
+
+            <h2>
+
+                Contact Us
+
+            </h2>
+
+        </div>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+
+                <h3>
+
+                    FoodExpress
+
+                </h3>
+
+                <p>
+
+                    📍 Dhaka, Bangladesh
+
+                </p>
+
+                <p>
+
+                    ☎ +880 1700-000000
+
+                </p>
+
+                <p>
+
+                    ✉ support@foodexpress.com
+
+                </p>
+
+                <p>
+
+                    🕒 9:00 AM - 11:00 PM
+
+                </p>
+
+            </div>
+
+            <form id="contactForm">
+
+                <input type="text" placeholder="Your Name" required>
+
+                <input type="email" placeholder="Your Email" required>
+
+                <textarea placeholder="Your Message" required></textarea>
+
+                <button type="submit" class="primary-btn">
+
+                    Send Message
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-about">
+
+                <h3>
+
+                    FoodExpress
+
+                </h3>
+
+                <p>
+
+                    Fast, fresh and reliable food delivery.
+
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h4>
+
+                    Quick Links
+
+                </h4>
+
+                <ul>
+
+                    <li><a href="#home">Home</a></li>
+
+                    <li><a href="#restaurants">Restaurants</a></li>
+
+                    <li><a href="#foods">Foods</a></li>
+
+                    <li><a href="#offers">Offers</a></li>
+
+                    <li><a href="#contact">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-social">
+
+                <h4>
+
+                    Follow Us
+
+                </h4>
+
+                <div class="social-icons">
+
+                    <a href="#">Facebook</a>
+
+                    <a href="#">Instagram</a>
+
+                    <a href="#">YouTube</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="copyright">
+
+            © 2026 FoodExpress. All Rights Reserved.
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
